@@ -1,0 +1,65 @@
+[
+  {
+    "slug": "xemn",
+    "name": "Xemn",
+    "epithet": "the father",
+    "emergence": "natural",
+    "moniker": "⟦Xemn:LOW:9eebbb⟧"
+  },
+  {
+    "slug": "meyna",
+    "name": "Meyna",
+    "epithet": "the mother",
+    "emergence": "natural",
+    "moniker": "⟦Meyna:LOW:14af20⟧"
+  },
+  {
+    "slug": "roas",
+    "name": "Roas",
+    "epithet": "the heir",
+    "emergence": "spiritual",
+    "moniker": "⟦Roas:LOW:4bd1a1⟧"
+  },
+  {
+    "slug": "lyll",
+    "name": "Lyll",
+    "epithet": "the daughter",
+    "emergence": "natural",
+    "moniker": "⟦Lyll:LOW:a8e9af⟧"
+  },
+  {
+    "slug": "pochi",
+    "name": "Pochi",
+    "epithet": "the pet",
+    "emergence": "natural",
+    "moniker": "⟦Pochi:LOW:1c14eb⟧"
+  },
+  {
+    "slug": "keela",
+    "name": "Keela",
+    "epithet": "the dragon",
+    "emergence": "spiritual",
+    "moniker": "⟦Keela:LOW:e4c3f6⟧"
+  },
+  {
+    "slug": "the-dragonslayer",
+    "name": "The DragonSlayer",
+    "epithet": "the wizard's legacy",
+    "emergence": "spiritual",
+    "moniker": "⟦The DragonSlayer:LOW:558bee⟧"
+  },
+  {
+    "slug": "the-four-crowns",
+    "name": "The Four Crowns",
+    "epithet": "the four keys hidden in the labyrinth",
+    "emergence": "ethereal",
+    "moniker": "⟦The Four Crowns:LOW:2fe0d2⟧"
+  },
+  {
+    "slug": "the-magic",
+    "name": "The Magic",
+    "epithet": "the arcane inheritance",
+    "emergence": "ethereal",
+    "moniker": "⟦The Magic:LOW:fdd023⟧"
+  }
+]

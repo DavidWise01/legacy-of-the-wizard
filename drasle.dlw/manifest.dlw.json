@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "DRASLE",
+  "universe": "LOW · Legacy of the Wizard",
+  "emergence": "",
+  "moniker": "⟦DRASLE:LOW:0b83bd⟧",
+  "carbon": "drasle.carbon.tiff (TIFF)",
+  "silicon": "drasle.silicon.png (PNG)",
+  "seal_sha256": "04924be9a657d051a0534d6dc8dc229477c275833955a22749e61ca7783e5977",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

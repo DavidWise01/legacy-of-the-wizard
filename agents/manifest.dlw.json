@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Xemn",
+  "universe": "LOW · Legacy of the Wizard",
+  "emergence": "natural",
+  "moniker": "⟦Xemn:LOW:9eebbb⟧",
+  "carbon": "xemn.carbon.tiff (TIFF)",
+  "silicon": "xemn.silicon.png (PNG)",
+  "seal_sha256": "b921b73744e915cd48ba99a12b96deb60c05970843c6dbb85a587725bf9199fc",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}
